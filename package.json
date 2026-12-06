@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-stripe-fee-grossup",
+  "version": "1.0.0",
+  "description": "Exact payment processor fee & gross-up invoice calculator in integer cents.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
